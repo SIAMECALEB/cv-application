@@ -1,0 +1,41 @@
+{
+  "name": "cv-application",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A responsive CV builder built with React and Vite. Users can input personal, educational, and professional details to generate a polished résumé.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "lucide-react": "^0.552.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@types/react": "^19.1.16",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.4",
+    "eslint": "^9.36.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.22"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "cv",
+    "resume-builder",
+    "portfolio",
+    "responsive",
+    "react-project"
+  ],
+  "author": "Caleb Siame",
+  "license": "MIT"
+}
